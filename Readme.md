@@ -1,7 +1,7 @@
 RC4 - ENCRYPT
 1. Giới thiệu:
 - Chương trình này thực hiện thuật toán mã hoá RC4.
-- Bạn chỉ cần chạy file main.exe rồi nhập input và nhận kết quả là bản mã cipher.
+- Bạn chỉ cần chạy file run.bat trong VS Code rồi nhập input và nhận kết quả là bản mã cipher.
 2. Cấu trúc project:
 - RC4.h: Header chung: khai báo kích thước, nguyên mẫu hàm, hằng số.
 - swap.c: Hàm swap() hoán đổi hai giá trị byte, dùng cho KSA và PRGA.
@@ -13,7 +13,7 @@ RC4 - ENCRYPT
 - run.bat: Script chạy trên Windows: biên dịch (nếu cần) và thực thi chương trình, sau đó nhập input từ bàn phím.
 3. Cách chạy:
 - Mở thư mục project RC4_Encrytion trên VS Code
-- Thực hiện chạy file main.exe
+- Thực hiện chạy file run.bat trong VS Code
 - Nhập input gồm Plaintext (chuỗi kí tự ASCII có thể bao gồm cả dấu khoảng trắng) và Key (chuỗi kí tự ASCII)
 - Output là bản mã cipher C in ra ở dạng nhị phân hoặc hex (có dấu khoảng trắng phân biệt mỗi kí tự).
 4. Bộ test vector:
